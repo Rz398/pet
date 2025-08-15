@@ -1,0 +1,30 @@
+server:
+  port: 8888
+
+
+
+#绑定mybatis
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/enterprise_onboarding
+    username: root
+    password: 123456
+
+#  data:
+#    redis:
+#      host: localhost
+#      post: 6379
+#      password: 123456
+
+
+
+#开启驼峰命名和下划线命名自动匹配
+mybatis:
+  configuration:
+    map-locations: class:path:/mapper/*.xml
+    map-underscore-to-camel-case: true
+    type-aliases-package: com.rs.e_onboarding.entity
+#
+
+
